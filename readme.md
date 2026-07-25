@@ -5,23 +5,6 @@
 ## *About Me:*
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=25&duration=2200&pause=750&color=DDDDDD&center=false&vCenter=true&width=550&lines=Python+Developer;Data+Science+Enthusiast;Machine+Learning+%26+Generative+AI;Computer+Science+Engineer" alt="Typing SVG"/>
 
-
-## *Connect With Me:*
-
-<p align="left">
-  <a href="https://linkedin.com/in/shubhamraj22" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="https://discordapp.com/users/1061666433890783274" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>
-
-  <a href="mailto:shubhamraj12114@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
 ## *Tools & Technology:*
 <p align="left">
 
@@ -80,6 +63,22 @@
 ## *🔝 Top Contributed Repository:*
 
 ![](https://github-contributor-stats.vercel.app/api?username=shubhamraj22&limit=5&theme=dark&combine_all_yearly_contributions=true&hide_border=true)
+
+## *Connect With Me:*
+
+<p align="left">
+  <a href="https://linkedin.com/in/shubhamraj22" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://discordapp.com/users/1061666433890783274" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  </a>
+
+  <a href="mailto:shubhamraj12114@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
 ---
 ![](https://komarev.com/ghpvc/?username=shubhamraj22&label=Profile%20Views&color=0e75b6&style=flat)
