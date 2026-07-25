@@ -56,7 +56,7 @@
 ## *Github Stats:*
 <p align="left">
   <img width="430" src="https://github-readme-stats.shion.dev/api?username=shubhamraj22&theme=dark&hide_border=false&include_all_commits=true&count_private=false"/>
-  <img align="right" width="320" src="./image1.png"/>
+  <img align="right" width="500" src="./1 image.gif"/>
 </p>
 
 <div style="clear: both;"></div>
