@@ -54,7 +54,7 @@
 </p>
 
   
-<h2 align="center">𝑪𝒐𝒏𝒕𝒓𝒊𝒃𝒖𝒕𝒊𝒐𝒏 𝑮𝒓𝒂𝒑𝒉 📈</h2>
+<h2 align="center"></h2>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamraj22&bg_color=0d1117&color=3fb950&line=3fb950&point=3fb950&area=true&area_color=1f6f43&hide_border=true&title_color=3fb950&custom_title=Shubham%20Raj's%20GitHub%20Contribution%20Graph"/>
