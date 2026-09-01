@@ -1,6 +1,8 @@
 <p align="center">
   <img src="./banner3.png" alt="Banner" width="65%">
 </p>
+> [!UPDATE]
+> **New!** Hey this is shubham raj building and working someyhing new projeect hopw it will be live soon 
 
 ## *About Me:*
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=25&duration=2200&pause=750&color=DDDDDD&center=false&vCenter=true&width=550&lines=Python+Developer;Data+Science+Enthusiast;Machine+Learning+%26+Generative+AI;Computer+Science+Engineer" alt="Typing SVG"/>
@@ -35,13 +37,11 @@
 <img src="https://skillicons.dev/icons?i=nodejs" width="45"/>
 
 </p>
-
 ## *Github Stats:*
 <p align="left">
   <img width="430" src="https://github-readme-stats.shion.dev/api?username=shubhamraj22&theme=dark&hide_border=false&include_all_commits=true&count_private=false"/>
   <img align="right" width="380" src="./3 image.gif"/>
 </p>
-
 <div style="clear: both;"></div>
 
 <p 
@@ -79,7 +79,6 @@
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
-
 ---
 ![](https://komarev.com/ghpvc/?username=shubhamraj22&label=Profile%20Views&color=0e75b6&style=flat)
 
