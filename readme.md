@@ -1,8 +1,11 @@
 <p align="center">
   <img src="./banner3.png" alt="Banner" width="65%">
 </p>
-> [!UPDATE]
-> **New!** Hey this is shubham raj building and working someyhing new projeect hopw it will be live soon 
+
+> [!TIP]
+> **Don't chase technologies. Chase problems.**  
+> Frameworks will change, languages will evolve, and tools will be replaced. The engineer who knows how to think, debug, adapt, and keep learning will always stay relevant.
+---
 
 ## *About Me:*
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=25&duration=2200&pause=750&color=DDDDDD&center=false&vCenter=true&width=550&lines=Python+Developer;Data+Science+Enthusiast;Machine+Learning+%26+Generative+AI;Computer+Science+Engineer" alt="Typing SVG"/>
@@ -79,7 +82,7 @@
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
----
+
 ![](https://komarev.com/ghpvc/?username=shubhamraj22&label=Profile%20Views&color=0e75b6&style=flat)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
