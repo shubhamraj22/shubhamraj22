@@ -1,16 +1,16 @@
-<p align="center">
+<!--<p align="center">
   <img src="./banner3.png" alt="Banner" width="65%">
-</p>
+</p> -->
 
 > [!TIP]
 > **Don't chase technologies. Chase problems.**  
 > Frameworks will change, languages will evolve, and tools will be replaced. The engineer who knows how to think, debug, adapt, and keep learning will always stay relevant.
 ---
 
-## *About Me:*
+### *About Me:*
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=25&duration=2200&pause=750&color=DDDDDD&center=false&vCenter=true&width=550&lines=Python+Developer;Data+Science+Enthusiast;Machine+Learning+%26+Generative+AI;Computer+Science+Engineer" alt="Typing SVG"/>
 
-## *Tools & Technology:*
+### *Tools & Technology:*
 <p align="left">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45"/>
@@ -41,7 +41,7 @@
 
 </p>
 
-## *Github Stats:*
+### *Github Stats:*
 <p align="left">
   <img width="430" src="https://github-readme-stats.shion.dev/api?username=shubhamraj22&theme=dark&hide_border=false&include_all_commits=true&count_private=false"/>
   <img align="right" width="380" src="./3 image.gif"/>
@@ -60,15 +60,15 @@
   
 <h2 align="center"></h2>
 
-<p align="center">
+<!-- <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamraj22&bg_color=0d1117&color=3fb950&line=3fb950&point=3fb950&area=true&area_color=1f6f43&hide_border=true&title_color=3fb950&custom_title=Shubham%20Raj's%20GitHub%20Contribution%20Graph"/>
-</p>
+</p> -->
 
-## *🔝 Top Contributed Repository:*
+ <!-- ## *🔝 Top Contributed Repository:*
 
-![](https://github-contributor-stats.vercel.app/api?username=shubhamraj22&limit=5&theme=dark&combine_all_yearly_contributions=true&hide_border=true)
+![](https://github-contributor-stats.vercel.app/api?username=shubhamraj22&limit=5&theme=dark&combine_all_yearly_contributions=true&hide_border=true) -->
 
-## *Connect With Me:*
+### *Reach Out @:*
 
 <p align="left">
   <a href="https://linkedin.com/in/shubhamraj22" target="_blank">
